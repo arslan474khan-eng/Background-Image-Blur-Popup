@@ -1,0 +1,108 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background: url("https://images.unsplash.com/photo-1455894127589-22f75500213a?q=80&w=1087&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: center;
+    transition: filter .7s;
+
+}
+.active.container{
+    filter: blur(5px) brightness(.7);
+}
+h1{
+    font-size: 60px;
+    color: white;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.btn{
+    width: 200px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: orangered;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    filter: brightness(.8);
+}
+
+.popup-container{
+   position: fixed;
+   left: 50%;
+   transform: translateX(-50%);
+   width: 400px;
+   height: 200px;
+   top: 30%;
+   background-color: white;
+   display: flex;
+   flex-direction: column;
+    padding: 20px;
+    background: url("https://images.unsplash.com/photo-1452457750107-cd084dce177d?q=80&w=1101&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: center;
+     box-shadow: 0 4px 8px rgba(0, 0,0, 0.3);
+    transition: all .7s;
+    opacity: 1;
+}
+
+
+h4{
+    font-size: 30px;
+    color: blueviolet;
+    margin: 10px 0;
+
+}
+
+label{
+    color:rgb(78, 73, 73);
+    font-size: 15px;
+}
+
+.input{
+    padding: 10px ;
+    margin: 10px 0;
+    text-align: center;
+    font-size: 20px;
+    border: 2px solid;
+    border-radius:5px ;
+}
+
+.popup-btn{
+    padding: 10px ;
+    border: 2px solid;
+    background-color: orangered;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.close-icon{
+    position: absolute;
+    right: 20px;
+    cursor: pointer;
+
+}
+
+.close-icon:hover{
+    color: red;
+}
+
+.active.popup-container{
+    visibility: hidden;
+    opacity: 0;
+    top: 10%; 
+}
